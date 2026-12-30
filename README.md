@@ -9,14 +9,14 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=23&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Python+Developer;IoT+%26+Network+Security;Ethical+Hacking+Learner;Building+Secure+%26+Smart+Systems;Learning+%7C+Building+%7C+Innovating" />
 </p>
-
+<!--
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mantrapatil003&label=PROFILE+VIEWS&color=00C9A7&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/mantrapatil003?label=Followers&style=for-the-badge&color=00F5FF" />
 </p>
 
 ---
-
+-->
 ##  About Me
 
 ```python
@@ -116,6 +116,8 @@ My personal portfolio showcasing my development journey and projects.
 
 ---
 -->
+
+<!--
 ##  GitHub Statistics
 
 <p align="center">
@@ -126,8 +128,8 @@ My personal portfolio showcasing my development journey and projects.
 <p align="center">
   <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mantrapatil003&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF" />
 </p>
+-->
 
----
 <!--
 ##  Contribution Activity
 
@@ -170,10 +172,11 @@ My personal portfolio showcasing my development journey and projects.
    "Think Secure. Build Smart. Innovate Fearlessly."
 </h3>
 -->
+<!--
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=1500&color=00F5FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Stay+Curious.+Stay+Secure.+%F0%9F%94%90" />
 </p>
-
+-->
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
