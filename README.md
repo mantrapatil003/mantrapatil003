@@ -189,11 +189,11 @@ My personal portfolio showcasing my development journey and projects.
 </p>
 
 ---
-
+<!--
 <h3 align="center">
    "Think Secure. Build Smart. Innovate Fearlessly."
 </h3>
-
+-->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=1500&color=00F5FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Stay+Curious.+Stay+Secure.+%F0%9F%94%90" />
 </p>
