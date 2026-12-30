@@ -45,45 +45,21 @@ class MantraPatil:
 
 me = MantraPatil()
 ```
-
+<!--
 -  Passionate about **Cybersecurity & Digital Security**.
 -  Exploring and Interested in **IoT, Networking and Embedded Systems**.
 -  Building practical projects to solve real-world problems..
 -  Interested in Open Source and Tech Communities.
-
+-->
 ---
 
 ##  Tech Stack & Technologies
 
-###  Programming Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,ts,bash" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,ts,bash,react,vite,tailwind,supabase,flask,linux,kali,debian,arduino,git,github,vscode,windows,docker,mysql,sqlite,vercel" />
 </p>
 
-###  Frameworks & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,supabase,flask" />
-</p>
-
-###  Cybersecurity & Operating Systems
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,kali,debian,arduino" />
-</p>
-
-###  Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,docker" />
-</p>
-
-###  Databases & Cloud
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase,vercel" />
-</p>
 
 ---
 <!--
@@ -152,14 +128,14 @@ My personal portfolio showcasing my development journey and projects.
 </p>
 
 ---
-
+<!--
 ##  Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mantrapatil003&bg_color=0D1117&color=00F5FF&line=00C9A7&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </p>
+-->
 
----
 <!--
 ##  Current Goals
 
