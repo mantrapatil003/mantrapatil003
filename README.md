@@ -3,7 +3,7 @@
 <h1 align="center"> Hey! I'm Mantra Patil</h1>
 
 <h3 align="center">
-  Cybersecurity & IoT Student | Python Developer | Tech Explorer
+  Cybersecurity & IoT Student | Python <!-- Developer--> | Tech Explorer
 </h3>
 
 <p align="center">
